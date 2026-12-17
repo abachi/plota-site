@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy, Plota</title>
+  <meta name="description" content="What the Plota memory game collects, where it goes, and how to turn it off.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <nav aria-label="Site">
+        <a href="./">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy policy</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Privacy policy</h1>
+      <p class="muted">For the Plota memory game for Android. Effective date: 17 December 2026.</p>
+
+      <h2>The short version</h2>
+      <ul>
+        <li>Plota records how the game is played, so I can see which Levels are too hard and whether people come back.</li>
+        <li>It does not collect your name, email address, phone number, contacts, photos, location or advertising id. There is no account and no sign-in.</li>
+        <li>The data goes to PostHog, an analytics service.</li>
+        <li>You can turn it off at any time in Settings.</li>
+      </ul>
+
+      <h2>The anonymous id</h2>
+      <p>The first time you open Plota, it makes up a random id for that install, a string of letters and numbers that is not linked to you, your phone number or your Google account. Every event below carries this id, so the events from one install can be grouped together. If you uninstall and reinstall the game, it makes a new id.</p>
+
+      <h2>What the game records</h2>
+      <p>These are all the events Plota sends, and everything each one contains.</p>
+      <dl>
+        <dt><code>app_open</code></dt>
+        <dd>You opened the game. No other details.</dd>
+        <dt><code>run_start</code></dt>
+        <dd>You started a new Run (a game of several Levels). No other details.</dd>
+        <dt><code>level_start</code></dt>
+        <dd>A Level began, with the Level number, the number of rows of Bars, the number of Slots, the number of gaps (missing Bars), how long the Bars were shown (the Memorise phase) and how long you had to guess (the Guess time).</dd>
+        <dt><code>guess</code></dt>
+        <dd>You made a guess, with whether it was right, whether the time ran out, and how many seconds it took.</dd>
+        <dt><code>run_end</code></dt>
+        <dd>A Run ended, with the score, the Level reached, the number of Levels played, how long the Run lasted in seconds, and why it ended: out of lives, or you left the app.</dd>
+        <dt><code>settings_changed</code></dt>
+        <dd>You changed a setting, with which setting and its new value (for example, sound turned off).</dd>
+      </dl>
+
+      <h2>Technical details sent with each event</h2>
+      <p>PostHog's app library adds a few technical details to each event, such as the time, the app version, the Android version, the phone model, the screen size and the language. Like any service that receives data over the internet, PostHog also sees your internet (IP) address, and may use it to estimate the country. Plota does not use these to identify you.</p>
+
+      <h2>What stays on your phone</h2>
+      <p>Your best score and your settings are kept on your phone and are not sent anywhere, apart from the <code>settings_changed</code> event above.</p>
+
+      <h2>Where the data goes</h2>
+      <p>The events are sent to PostHog, which stores them for me. Plota talks to no other service and has no server of its own. PostHog's handling of the data is described in <a href="https://posthog.com/privacy">PostHog's privacy policy</a>. The data is not sold, and is not used for advertising.</p>
+
+      <h2>When you are offline</h2>
+      <p>If you play without an internet connection, the events wait on your phone and are sent the next time it is online.</p>
+
+      <h2>How to turn it off</h2>
+      <p>Open Settings in the game and turn off "Anonymous usage data". From that moment Plota sends nothing at all, not even the event for that change, and any events still waiting to be sent are deleted from your phone. The game works the same with it off. You can turn it back on in the same place.</p>
+
+      <h2>Children</h2>
+      <p>Plota asks no one for personal information, children included, and the events above contain none.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If what Plota collects changes, this page will change first, with a new effective date at the top.</p>
+
+      <h2>Contact</h2>
+      <p>For questions about this policy or the data, open an issue on the <a href="https://github.com/abachi/plota-site/issues">Plota site's GitHub Issues page</a>. Issues there are public, so do not include anything private.</p>
+    </main>
+    <footer>
+      <p><a href="./">Back to the Plota home page</a></p>
+    </footer>
+  </div>
+</body>
+</html>
